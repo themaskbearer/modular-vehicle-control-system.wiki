@@ -6,3 +6,5 @@ Next steps:
 * Improve AI algorithm
   * Change method used to compare memories
   * Change basis on which memories are selected
+* Continue cleaning and adjust architecture as necessary
+  * add more C++11, etc.
