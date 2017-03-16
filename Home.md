@@ -6,5 +6,7 @@ Next steps:
 * Improve AI algorithm
   * Change method used to compare memories
   * Change basis on which memories are selected
+* Convert structs to arrays/vectors for xyz dimensions
 * Continue cleaning and adjust architecture as necessary
+  * get rid of magic numbers (why are there so many....)
   * add more C++11, etc.
