@@ -8,5 +8,5 @@ Next steps:
   * Change basis on which memories are selected
 * Convert structs to arrays/vectors for xyz dimensions
 * Continue cleaning and adjust architecture as necessary
-  * get rid of magic numbers (why are there so many....)
+  * get rid of magic numbers 
   * add more C++11, etc.
