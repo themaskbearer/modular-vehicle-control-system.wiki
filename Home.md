@@ -10,3 +10,4 @@ Next steps:
 * Continue cleaning and adjust architecture as necessary
   * get rid of magic numbers 
   * add more C++11, etc.
+  * Fix thread class to close correctly
