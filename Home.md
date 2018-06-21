@@ -4,7 +4,10 @@ Welcome to the modular-vehicle-control-system wiki!
 Next steps:
 * ~~create interface to unify SimulationEngine and real hardware interface to be easily swapped out~~
 * Add independent build system (cmake or something)
-* Add command line args for configuration changes 
+* Add command line args for configuration changes
+  * log file paths
+  * Ability to save and load memories from file
+  * Ncurses console (data like current position, current target, ability to break motors, stop and save, etc.)
 * Add more increasingly complicated paths
 * Add different simulation environments
 * Improve AI algorithm
