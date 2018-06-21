@@ -14,13 +14,10 @@ Next steps:
   * ~~Change method used to compare memories~~
   * Add confidence measuring to memories
   * Add re-learning behavior
-  * See [[Algorithm Discussions]]
+  * See [[Algorithm Discussion]]
 * Convert structs to arrays/vectors for xyz dimensions
 * Continue cleaning and adjust architecture as necessary
   * get rid of magic numbers 
   * use smart pointers
   * use c++11 threads
   * Fix thread class to close correctly
-
-Long Term:
-* Consider implementing a neural net to create a control system for the vehicle.  This will provide interpolation capability that discrete memories don't provide.  Use the memories discovered from learning as inputs for training.
