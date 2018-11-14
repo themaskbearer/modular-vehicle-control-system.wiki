@@ -20,6 +20,6 @@ Next steps:
 * Convert structs to arrays/vectors for xyz dimensions
 * Continue cleaning and adjust architecture as necessary
   * get rid of magic numbers 
-  * use smart pointers
-  * use c++11 threads
-  * Fix thread class to close correctly
+  * ~~use smart pointers~~
+  * ~~use c++11 threads~~
+  * ~~Fix thread class to close correctly~~
