@@ -4,6 +4,8 @@ Welcome to the modular-vehicle-control-system wiki!
 Next steps:
 * ~~create interface to unify SimulationEngine and real hardware interface to be easily swapped out~~
 * Add independent build system (cmake or something)
+* Clean shutdown
+  * including shutting down all the loggers
 * Add command line args for configuration changes
   * log file paths
   * Ability to save and load memories from file
