@@ -23,3 +23,4 @@ Next steps:
   * ~~use smart pointers~~
   * ~~use c++11 threads~~
   * ~~Fix thread class to close correctly~~
+* Add unit tests
